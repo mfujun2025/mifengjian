@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>干气密封怎么选：螺旋槽气膜、四种布置与失效排查 - 密封件.cn</title>
+<meta name="description" content="干气密封靠微米级气膜非接触运行，不是泵用机械密封换个尺寸。本文按气膜形成、单端面/串联/双端面布置、密封气系统与失效信号讲清选型与采购边界。">
+<meta name="keywords" content="干气密封,压缩机干气密封,螺旋槽气膜,串联式干气密封,干气密封失效">
+<link rel="canonical" href="https://xn--5nq252acf.cn/articles/dry-gas-seal-guide/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="干气密封怎么选：螺旋槽气膜、四种布置与失效排查 - 密封件.cn">
+<meta property="og:description" content="干气密封靠微米级气膜非接触运行，不是泵用机械密封换个尺寸。本文按气膜形成、单端面/串联/双端面布置、密封气系统与失效信号讲清选型与采购边界。">
+<meta property="og:url" content="https://xn--5nq252acf.cn/articles/dry-gas-seal-guide/">
+<meta property="og:site_name" content="密封件.cn">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "干气密封怎么选：螺旋槽气膜、四种布置与失效排查",
+ "description": "干气密封靠微米级气膜非接触运行，不是泵用机械密封换个尺寸。本文按气膜形成、单端面/串联/双端面布置、密封气系统与失效信号讲清选型与采购边界。",
+ "datePublished": "2026-11-24",
+ "dateModified": "2026-11-24",
+ "inLanguage": "zh-CN",
+ "author": {
+  "@type": "Organization",
+  "name": "密封件.cn"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "密封件.cn"
+ },
+ "mainEntityOfPage": "https://xn--5nq252acf.cn/articles/dry-gas-seal-guide/"
+}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="/">密封件<span>.cn</span></a>
+    <nav class="topnav">
+      <a href="/">首页</a>
+      <a href="/tool/">规格查询</a>
+      <a href="/materials/">材质百科</a>
+      <a href="/articles/">技术文章</a>
+      <a href="/faq/">常见问题</a>
+      <a href="/contact/">选型咨询</a>
+    </nav>
+  </div>
+</header>
+
+
+<article class="article" style="margin:26px 0">
+  <div class="wrap" style="padding:0">
+    <div class="crumb" style="max-width:820px;margin:0 auto 14px"><a href="/">首页</a> / <a href="/articles/">技术文章</a> / 正文</div>
+    <div style="max-width:820px;margin:0 auto">
+      <h1>干气密封怎么选：螺旋槽气膜、四种布置与失效排查</h1>
+      <div class="meta">2026-11-24　·　技术文章</div>
+      <p>压缩机轴端一直漏油、工艺气被油污染、环保报警反复出现，换了几套泵用机械密封仍解决不了——这类问题多半不是密封件买错了型号，而是选错了密封类型。干气密封用一层极薄的气膜把动静环分开，运转时几乎无接触磨损，已成为离心压缩机、螺杆压缩机与膨胀机常见的轴端方案。但它对密封气洁净度、压差和转向极其敏感：气膜建不起来，几微米的空间就变成研磨面。本文只回答四个问题：它和液体机械密封差在哪、气膜怎么形成、四种布置怎么分、现场哪些信号说明气膜正在失效。</p>
+<h2>一、先分清边界：干气密封不是泵用机械密封</h2>
+<p>国际标准 <strong>ISO 6368:2021《石油、石化与天然气工业——轴流、离心与螺杆压缩机及膨胀机用干气密封系统》</strong>目前处于 Published 状态，2021-11 发布，第 1 版。其范围明确覆盖上述旋转机械的干气密封系统，适用于炼厂，也适用于石化、天然气处理、LNG 与油气生产设施；同时明确<strong>不适用于间隙密封、节流环密封与油封</strong>。该标准说明自己是对 API Std 692 第 1 版（2018）的补充。行业资料亦将 API 617 归为压缩机主机要求、API 692 归为干气密封系统要求，后者涉及密封气调理、过滤、控制面板与监测仪表。</p>
+<p>所以先做一次分类判断：</p>
+<table>
+<thead>
+<tr>
+<th>方案</th>
+<th>端面间介质</th>
+<th>运行时接触状态</th>
+<th>典型位置</th>
+<th>关键依赖</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>干气密封</td>
+<td>洁净气体</td>
+<td>正常转速下非接触</td>
+<td>工艺气体压缩机、膨胀机轴端</td>
+<td>密封气洁净度、压差、槽型与转向</td>
+</tr>
+<tr>
+<td>油膜密封（湿式）</td>
+<td>高压油</td>
+<td>油膜隔开摩擦副</td>
+<td>老式压缩机轴端</td>
+<td>油泵、冷却、分离与污油处理</td>
+</tr>
+<tr>
+<td>泵用液体机械密封</td>
+<td>液体润滑膜或屏障液</td>
+<td>端面贴合、液膜润滑</td>
+<td>离心泵、搅拌器轴端</td>
+<td>冲洗方案、介质润滑性、摩擦副配对</td>
+</tr>
+<tr>
+<td>间隙/节流环密封</td>
+<td>气体节流</td>
+<td>非接触但泄漏较大</td>
+<td>低要求辅助位置</td>
+<td>间隙控制与节流级数</td>
+</tr>
+</tbody>
+</table>
+<p>泵轴上的机封选型逻辑不能直接搬到压缩机：前者围绕液膜、冲洗和摩擦副配对展开，后者围绕气膜与供气系统展开。需要泵用方案的对照可读本站<a href="/articles/pump-mechanical-seal-guide/">泵用机械密封怎么选</a>。采购时如果只报「轴径 + 介质 + 压力」，压缩机干气密封基本无法定型。</p>
+<h2>二、气膜怎么形成：螺旋槽、起浮与三个运行阶段</h2>
+<p>典型的单端面干气密封由随轴旋转的动环、装在卡匣里由弹簧轻压的静环、辅助 O 型圈和接入端面的密封气组成。动环端面加工有浅螺旋槽，静环保留一段无槽的「坝区」。旋转时槽把气体向坝区泵送并受压，产生开启力；开启力超过弹簧力与介质侧压力之和后，两端面被顶开，形成数微米厚的气膜。行业资料描述的典型厚度是「数微米」，厂商资料常见 2~5 微米的说法，属于结构与工况相关的厂商口径，不能当作所有型号的验收值。</p>
+<p>气膜同时承担润滑、承载与节流：有槽区负责建立开启力，无槽坝区负责限制泄漏。它的刚度来自气体被压缩后的反作用——间隙变小则开启力上升，间隙变大则开启力下降，因此能在一定范围内自稳定。</p>
+<p>运行分三个阶段，检修判断也要按阶段理解：</p>
+<ol>
+<li><strong>静止与盘车阶段</strong>：转速不足以起浮，端面在弹簧力下贴合，靠辅助密封控制泄漏。</li>
+<li><strong>正常转速阶段</strong>：达到起浮条件后进入非接触运行，这时的风险是污染颗粒划伤端面、密封气失压或流量不足。</li>
+<li><strong>停机降速阶段</strong>：转速跌破起浮条件，端面重新接触，直到轴完全停止；频繁启停会把这段接触磨损累积起来。</li>
+</ol>
+<p>因此「干气密封零磨损」只在正常运行阶段近似成立。把压缩机频繁启停当普通泵使用，寿命不会按样本上的连续运行年限兑现。</p>
+<h2>三、四种常见布置：单端面、双端面、串联与带级间迷宫</h2>
+<p>布置形式回答的是「工艺气能不能外泄、有没有备用密封」这个问题。Flowserve 的 Gaspac 干气密封产品页列出单端面（S）、双端面（D）、串联（T）以及带级间迷宫的串联（L）等标准构型；下表按公开资料归纳适用边界，具体压力等级、轴径与试验值以设备厂家图纸为准。</p>
+<table>
+<thead>
+<tr>
+<th>布置</th>
+<th>结构特征</th>
+<th>主要优势</th>
+<th>适用边界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单端面</td>
+<td>一组摩擦副，工艺气侧对大气侧</td>
+<td>系统最简单、成本较低</td>
+<td>工艺气允许微量外泄的低危场合</td>
+</tr>
+<tr>
+<td>双端面（背靠背）</td>
+<td>两组摩擦副反向布置，中间通入隔离气</td>
+<td>外泄的是隔离气而非工艺气</td>
+<td>有毒、易燃或不允许工艺气外泄的场合；供气系统更复杂</td>
+</tr>
+<tr>
+<td>串联式</td>
+<td>主密封与副密封同向串联</td>
+<td>主密封失效后副密封提供缓冲，便于计划停机</td>
+<td>石油化工、天然气管道等连续运行场合</td>
+</tr>
+<tr>
+<td>串联 + 级间迷宫</td>
+<td>两级之间增加迷宫节流</td>
+<td>降低副密封承受的压力与窜气量</td>
+<td>高压或要求更高冗余的压缩机</td>
+</tr>
+</tbody>
+</table>
+<p>厂商口径还提到多级串联用于极高压工况，但这属于具体产品系列能力，不构成「压力越高就一律加级数」的通用规则。选型顺序应当是：<strong>先确定允许外泄量与备用要求，再定布置，最后才谈端面尺寸与材质。</strong></p>
+<h2>四、槽型与转向：单旋向螺旋槽不能装反方向</h2>
+<p>槽型决定气体被泵送的方向，是干气密封最容易在图纸阶段埋雷的一项。行业资料把槽型大致分为三类，厂商产品页则常以自有名称出现（例如 Flowserve Gaspac 采用双向 T 槽与 Advanced Pattern Groove，并强调其膜刚度与阻尼）：</p>
+<table>
+<thead>
+<tr>
+<th>槽型</th>
+<th>典型特征</th>
+<th>适用与风险</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单向螺旋槽</td>
+<td>泵送效率高，启浮能力强</td>
+<td>转向固定时使用；若实际反向旋转，可能无法建立气膜</td>
+</tr>
+<tr>
+<td>双向槽（人字/V 形等）</td>
+<td>正反转都能产生开启力</td>
+<td>适用于可能反转、变速或停机惰走的机组；泵送效率通常有取舍</td>
+</tr>
+<tr>
+<td>T 形槽等组合槽型</td>
+<td>径向槽与周向槽组合</td>
+<td>厂商称其在压力波动与低速工况有优势，需按具体型号确认</td>
+</tr>
+</tbody>
+</table>
+<p>采购单上应写明<strong>额定转向、是否反转、盘车方式与最低连续转速</strong>。仅按轴径和压力订货，拿到单旋向槽型却装到可能反转的机组上，属于典型的「尺寸全对、开机就磨」。</p>
+<h2>五、密封气系统：压差、洁净度与趋势监测</h2>
+<p>干气密封的可靠性上限往往不在密封本体，而在供气系统。公开资料把污染侵入列为首要失效原因：颗粒、液滴或聚合烃进入密封气，或从工艺侧窜入，会划伤端面；划伤后槽型失去均匀泵送能力，转为间歇接触、发热与加速磨损。密封气供应压力或流量丧失，同样会使气膜塌陷；若供气压力低于工艺压力加所需裕量，工艺气倒流并把可凝组分带入端面。</p>
+<p>需要盯住的不是一个瞬时值，而是趋势：</p>
+<table>
+<thead>
+<tr>
+<th>监测项</th>
+<th>异常表现</th>
+<th>可能指向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>密封气与工艺气压差</td>
+<td>压差持续下降或反向</td>
+<td>供气不足、调压故障、工艺波动，气膜失稳风险</td>
+</tr>
+<tr>
+<td>一次密封排放/放空流量</td>
+<td>缓慢上升</td>
+<td>端面间隙扩大、磨损或热变形</td>
+</tr>
+<tr>
+<td>放空流量阶跃</td>
+<td>突然跳升</td>
+<td>污染事件、热冲击或端面破裂等离散事件</td>
+</tr>
+<tr>
+<td>振动与轴位移</td>
+<td>持续劣化、突发冲击</td>
+<td>喘振、转子扰动或轴承问题导致端面碰磨</td>
+</tr>
+<tr>
+<td>安装与检修记录</td>
+<td>投运后早期失效</td>
+<td>卡匣螺栓力矩、弹簧压缩量、壳体对中或装配污染</td>
+</tr>
+</tbody>
+</table>
+<p>行业资料提示，ISO 10816 系列用于旋转机械振动烈度评价，但并未专门规定振动与干气密封损坏之间的对应关系；不能把「振动合格」当作密封不会坏的证明。涉及开盖或泄放密封气的操作，必须执行场站隔离、动火与危险区域管理程序，本文不提供操作参数。</p>
+<h2>六、辅助 O 型圈：按气体成分与温度复核，不按端面材质顺推</h2>
+<p>动、静环的辅助密封圈常用 O 型圈，它属于静密封，却决定端面能否自由跟踪、以及工艺气会不会从背侧短路。选它的红线不是「端面是碳化硅所以 O 圈也用高级材质」，而是密封气与工艺气的成分、温度与是否含油含水。下表按本站<a href="/tool/">材质库</a>口径做初筛，最终必须结合气体全组分与设备厂家图纸验证。</p>
+<table>
+<thead>
+<tr>
+<th>气体工况初筛</th>
+<th>材质库中可参考的材质</th>
+<th>明确红线</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>洁净空气、氮气等干气，常温</td>
+<td>NBR -30~100 ℃、EPDM -50~150 ℃、FKM -20~200 ℃</td>
+<td>NBR 耐臭氧差；EPDM 一旦接触矿物油即溶胀</td>
+</tr>
+<tr>
+<td>含矿物油雾或烃类的工艺气</td>
+<td>NBR、HNBR -40~150 ℃、FKM -20~200 ℃</td>
+<td>EPDM、VMQ 禁用于矿物油与燃油；FKM 禁酮酯与刹车油</td>
+</tr>
+<tr>
+<td>含水汽、热水或蒸汽的工况</td>
+<td>EPDM -50~150 ℃ 可做耐水侧初筛</td>
+<td>NBR、HNBR、FKM、PU 在长期热水/蒸汽下均有水解或降解红线</td>
+</tr>
+<tr>
+<td>温度超出通用橡胶范围</td>
+<td>FFKM -20~300 ℃；PTFE 包覆圈 -60~260 ℃</td>
+<td>PTFE 本体无弹性，必须靠内芯或结构提供预紧；FFKM 需按牌号与介质逐项确认</td>
+</tr>
+</tbody>
+</table>
+<p>干气密封的「干」指的是端面不靠液体润滑，不意味着系统里绝对不能有油水。恰恰相反，密封气带液是端面杀手；辅助 O 型圈的一行材质红线，往往比主机压力参数更能解释一次非计划停机。</p>
+<h2>七、五个高频问题</h2>
+<p><strong>问：干气密封能不能直接替换泵用机械密封？</strong><br />
+答：不能按尺寸直接替换。两者一个靠气膜、一个靠液膜，供气/冲洗系统完全不同。压缩机轴端选型请按本文流程；泵轴密封请读<a href="/articles/pump-mechanical-seal-guide/">泵用机械密封指南</a>。</p>
+<p><strong>问：气膜是不是越厚越好？</strong><br />
+答：不是。气膜过薄会接触磨损，过厚会增大泄漏；厂商强调的「膜刚度与阻尼」是稳定性指标，不是厚度越大越安全。运行间隙按具体型号设计值判断。</p>
+<p><strong>问：密封气用氮气还是工艺气？</strong><br />
+答：公开资料显示两者都有应用。选择取决于气体洁净度、干燥度、是否与工艺相容以及现场供气可靠性，没有通用答案；关键是把过滤、调压与监测做完整，而不是只写一个气源名称。</p>
+<p><strong>问：机组可能反转，螺旋槽能通用吗？</strong><br />
+答：不能默认通用。单旋向螺旋槽依赖固定转向建立开启力；存在反转或惰走可能时，应向厂家确认双向槽或 T 形槽方案，并在采购单写明转向条件。</p>
+<p><strong>问：放空流量变大就必须立刻停机吗？</strong><br />
+答：放空流量是早期预警信号，缓慢上升和阶跃跳升含义不同。应按厂家报警设定值与场站规程处理，先核对供气、过滤与工艺波动，再决定计划停机或紧急隔离；不要自行放宽报警值继续运行。</p>
+<h2>结论</h2>
+<p>干气密封的选型排序是：<strong>先定允许外泄量与布置，再确认转向与槽型，然后落实密封气洁净度和压差，最后核对辅助 O 型圈材质。</strong>正常转速下靠气膜非接触运行，静止、启浮与停机阶段仍会接触；污染、失压、热变形、轴扰动和安装误差是五类主要失效入口。采购时把气体组分、转向、最低转速、供气条件与监测点写进技术协议，比只报轴径和压力有用得多。</p>
+<p>需要按尺寸反查 O 型圈规格，可用站内<a href="/tool/">规格查询工具</a>；若手上是压缩机非标卡匣、需要核对辅助密封圈材质或整套布置方案，把气体成分、温度、轴径、转速和允许泄漏量发到<a href="/contact/">询单页</a>，我们协助比对后再报价。密封气与液压介质混用场景，可一并参考<a href="/articles/hydraulic-fitting-seal-guide/">液压管接头密封选型</a>。</p>
+<h2>参考资料</h2>
+<ul>
+<li>International Organization for Standardization. <em>ISO 6368:2021: Petroleum, petrochemical and natural gas industries — Dry gas sealing systems for axial, centrifugal, and rotary screw compressors and expanders</em>. ISO, 2021, www.iso.org/standard/82220.html. Accessed 24 Nov. 2026.</li>
+<li>American Petroleum Institute. <em>API Std 692, Dry Gas Sealing Systems for Axial, Centrifugal, and Rotary Screw Compressors and Expanders</em>, 1st ed. 2018. Cited in ISO 6368:2021, www.iso.org/standard/82220.html. Accessed 24 Nov. 2026.</li>
+<li>Oil &amp; Gas Net. "Centrifugal Compressor Dry Gas Seal Failure Diagnosis." <em>oil-gas.net</em>, 3 Apr. 2025, oil-gas.net/centrifugal-compressor-dry-gas-seal-failure-diagnosis. Accessed 24 Nov. 2026.</li>
+<li>Flowserve. "Gaspac® Compressor Seal." <em>Flowserve</em>, flowserve.com/en/products/products-catalog/seals/mechanical-seals/flowserve-gaspacr-compressor-seal/. Accessed 24 Nov. 2026.</li>
+<li>Flowserve. "Mechanical Seal Piping Plans." <em>Flowserve</em>, flowserve.com/en/products/products-catalog/seals/mechanical-seal-piping-plans/. Accessed 24 Nov. 2026.</li>
+<li>德龙密封. "气体密封件的『隐形革命』：干气密封如何成为现代压缩机的金标准？" dlseals.cn/articles/2960.html, 19 Jan. 2026. Accessed 24 Nov. 2026.</li>
+<li>Cowseal. "What Are Gas Lubricated Mechanical Seals and How Do They Work." cowseal.com/what-are-gas-lubricated-mechanical-seals/, 12 Nov. 2026. Accessed 24 Nov. 2026.</li>
+<li>密封件.cn. "材质库." data/materials.json. 2026-11-24 核对.</li>
+</ul>
+      <div class="cta">
+        <h3>需要按你的实际工况定材质或规格？</h3>
+        <p>用工具输入温度与介质，可以直接看到推荐材质与被排除材质的原因；也可以把工况发给我们做一对一的选型确认。</p>
+        <a class="btn solid" href="/tool/" style="margin-right:10px">打开选型工具</a>
+        <a class="btn solid" href="/contact/">提交工况咨询</a>
+      </div>
+      <div class="rel"><h3>相关阅读</h3><ul><li><a href="/articles/o-ring-size-notation/">O 型圈规格怎么看：内径×截面、公差与 GB/T 3452.1 的表示法</a></li><li><a href="/articles/o-ring-material-selection/">O 型圈材质选型速查表：按温度和介质三步定材质</a></li><li><a href="/articles/o-ring-compression-groove-design/">O 型圈压缩率怎么取：静密封、往复动密封与旋转密封的沟槽设计要点</a></li><li><a href="/articles/o-ring-standards-comparison/">O 型圈标准对照：GB/T 3452.1、ISO 3601、JIS B 2401 与 AS568 能不能互换</a></li></ul></div>
+    </div>
+  </div>
+</article>
+
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>密封件.cn</h4>
+        <p>O 型密封圈规格查询与选型参考站。规格数据依据 GB/T 3452.1-2005（等同采用 ISO 3601-1），材质结论来自工程实践归纳，供设计选型与采购比对使用。</p>
+      </div>
+      <div>
+        <h4>工具与资料</h4>
+        <ul>
+          <li><a href="/tool/">O型圈规格查询工具</a></li>
+          <li><a href="/materials/">材质百科</a></li>
+          <li><a href="/articles/">技术文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/contact/">选型咨询与报价</a></li>
+          <li><a href="/about/">关于本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      © 2026 密封件.cn　本站数据仅供参考，正式定型请以厂家实测报告及标准原文为准。
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
