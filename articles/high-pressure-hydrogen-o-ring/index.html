@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高压氢气密封 O 型圈怎么选？35/70MPa 选材与 RGD 红线（ISO 19880-7:2025） - 密封件.cn</title>
+<meta name="description" content="高压氢气密封 O 型圈失效多因 RGD 而非表面泄漏。本文按 ISO 19880-7:2025 梳理 35/70MPa 选材、预冷温升、挡圈沟槽红线，并给出可写进技术协议的 RGD 报告与采购验收清单。">
+<meta name="keywords" content="高压氢气密封O型圈,氢气O型圈选型,快速气体减压RGD,ISO 19880-7:2025,35MPa70MPa密封">
+<link rel="canonical" href="https://xn--5nq252acf.cn/articles/high-pressure-hydrogen-o-ring/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="高压氢气密封 O 型圈怎么选？35/70MPa 选材与 RGD 红线（ISO 19880-7:2025） - 密封件.cn">
+<meta property="og:description" content="高压氢气密封 O 型圈失效多因 RGD 而非表面泄漏。本文按 ISO 19880-7:2025 梳理 35/70MPa 选材、预冷温升、挡圈沟槽红线，并给出可写进技术协议的 RGD 报告与采购验收清单。">
+<meta property="og:url" content="https://xn--5nq252acf.cn/articles/high-pressure-hydrogen-o-ring/">
+<meta property="og:site_name" content="密封件.cn">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "高压氢气密封 O 型圈怎么选？35/70MPa 选材与 RGD 红线（ISO 19880-7:2025）",
+ "description": "高压氢气密封 O 型圈失效多因 RGD 而非表面泄漏。本文按 ISO 19880-7:2025 梳理 35/70MPa 选材、预冷温升、挡圈沟槽红线，并给出可写进技术协议的 RGD 报告与采购验收清单。",
+ "datePublished": "2026-11-26",
+ "dateModified": "2026-11-26",
+ "inLanguage": "zh-CN",
+ "author": {
+  "@type": "Organization",
+  "name": "密封件.cn"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "密封件.cn"
+ },
+ "mainEntityOfPage": "https://xn--5nq252acf.cn/articles/high-pressure-hydrogen-o-ring/"
+}
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="logo" href="/">密封件<span>.cn</span></a>
+    <nav class="topnav">
+      <a href="/">首页</a>
+      <a href="/tool/">规格查询</a>
+      <a href="/materials/">材质百科</a>
+      <a href="/articles/">技术文章</a>
+      <a href="/faq/">常见问题</a>
+      <a href="/contact/">选型咨询</a>
+    </nav>
+  </div>
+</header>
+
+
+<article class="article" style="margin:26px 0">
+  <div class="wrap" style="padding:0">
+    <div class="crumb" style="max-width:820px;margin:0 auto 14px"><a href="/">首页</a> / <a href="/articles/">技术文章</a> / 正文</div>
+    <div style="max-width:820px;margin:0 auto">
+      <h1>高压氢气密封 O 型圈怎么选？35/70MPa 选材与 RGD 红线（ISO 19880-7:2025）</h1>
+      <div class="meta">2026-11-26　·　技术文章</div>
+      <p>氢气分子最小，按直觉它应该最容易穿透密封。但 Angst+Pfister 的实测口径是反的：氢在多数弹性体里溶解度低、扩散快，总体渗透率相比 CO₂ 并不高。高压氢气密封 O 型圈真正成批失效的原因，是快速泄压时溶进胶里的那部分气体来不及出来，把一只外观完好的圈从内部撑裂。</p>
+<p>你如果照搬氮气工况的经验挑一只 NBR 装上，静态氦检可能合格，几个加注循环后系统压力却往下掉。氦和氢的行为并不一样，氦检过关不等于氢工况过关。本文按 ISO 19880-7:2025 和可核验的试验口径，把渗透、泄漏、RGD、氢脆这四件常被混着说的事拆开，给你一套能写进采购技术协议的判断路径。</p>
+<h2>一、先分工况：35/70MPa 气氢、预冷加氢机、电解槽、液氢不是一套解法</h2>
+<p>先别急着挑材料，先把工况归类。同一个「氢气」词下面，压力、温度、泄压速率和介质纯度完全不同，失效机理也随之改变。按工程上常见的场景分四类看：</p>
+<ul>
+<li><strong>35MPa 气氢</strong>（瓶口阀、管阀件、压缩机级间）：压力不超过 35MPa，以常温为主；主要失效是渗透与装配损伤造成的泄漏；静密封 O 型圈为主，重点是牌号与沟槽匹配。</li>
+<li><strong>70MPa 气氢</strong>（加氢枪、储氢瓶阀）：压力不超过 70MPa、加注循环频繁；主要失效是 RGD 起泡开裂与高压侧挤出；用高硬度 HNBR/FKM 配抗挤压环，沟槽按氢暴露膨胀率修正。</li>
+<li><strong>预冷加氢机</strong>（T40/T30/T20 等级）：预冷氢气可低至 -40~-33℃，瓶内气体却会升温；主要失效是低温弹性丧失与高温强度下降同时出现；同一套密封必须两头都过。</li>
+<li><strong>电解槽/制氢设备</strong>：介质可能含碱液或纯水，温升逻辑与加氢不同，得按介质重新选材，别沿用瓶阀经验。</li>
+<li><strong>液氢 / -253℃ 那已经不是橡胶的主场</strong>——温度一到玻璃化，弹性就没了，得转向 PTFE 与金属密封，可读<a href="/articles/cryogenic-lng-seal-guide/">深冷温区为什么轮到 PTFE 与金属</a>。</li>
+</ul>
+<p>本文主场是气态 35/70MPa。想看完整的工况到型号路径，可以先过一遍<a href="/articles/o-ring-selection-workflow/">完整选型六步法</a>。如果只是反查一个现成尺寸，先用<a href="/tool/">规格查询工具</a>核对沟槽与线径，再往下看选材，能省掉大量无效询价。</p>
+<h2>二、渗透、泄漏、RGD、氢脆：四个词不能混着用</h2>
+<p>现场争论最常见的一幕，是把「漏气」「渗透」「起泡」「氢脆」当成一件事。这四种情况在现场经常被一句话带过，但处理方式完全不在一个层面——漏气要查装配，起泡要查泄压。<strong>渗透</strong>是气体分子溶进橡胶、扩散过去、从背面析出，属于材料行为；<strong>泄漏</strong>是走沟槽划伤、装配压伤、界面贴合不良这类缺陷通路，属于装配与结构问题。想分清「真漏」和「虚拟漏」，可以先读<a href="/articles/vacuum-o-ring-guide/">放气率、渗透率与「真漏/虚拟漏」的区分</a>。</p>
+<p>Angst+Pfister 的中文技术页给出实测口径：氢在弹性体里溶解度低、扩散快，总体渗透率相对并不高；其渗透试验按 ISO 2782-1，内部泄漏测试与渗透排序一致，某 FKM1 牌号在 NORSOK M-710 的 RGD 评级为 0000。NOK 恩福公开的氢气恒温泄漏对比数据覆盖 CIIR、FVMQ、EPDM、FKM、HNBR，可用于看同一测试条件下不同材料的差别。<strong>先把渗透与泄漏分开量化，再谈材料</strong>，顺序反了就会误判。</p>
+<p><strong>RGD（快速气体减压）是溶入橡胶的气体在外部压力骤降时来不及析出、在内部成核长大，使外观完好的 O 型圈起泡开裂。</strong> 英文全称 Rapid Gas Decompression。</p>
+<p><strong>氢脆</strong>则是完全另一回事，它是<strong>金属</strong>的晶格氢致脆化。橡胶没有金属晶格，把「氢脆」套到 O 型圈上，是中文资料里最常见的错位。标准归属也一样：<strong>ISO 11114-4:2017 是钢的抗氢脆试验方法，<a href="https://www.iso.org/standard/77832.html">ISO 11114-2:2021</a> 才是非金属材料与氢的相容性试验。</strong>这一条在第七节还会展开。</p>
+<h2>三、RGD 怎么把一只外观完好的 O 圈从内部撑裂</h2>
+<p>RGD（快速气体减压）的破坏过程有四步，每一步都不需要外观先坏：</p>
+<ol>
+<li><strong>溶解</strong>：高压下氢溶入弹性体网络，压力越高、暴露时间越长，溶解量越大。</li>
+<li><strong>骤降</strong>：泄压开始后外部压力快速下降，胶内部仍保持较高气体浓度。</li>
+<li><strong>过饱和成核</strong>：溶解气体过饱和，扩散速度跟不上压差变化，在材料内部或界面处形成微泡。</li>
+<li><strong>开裂失效</strong>：微泡合并成鼓包与内部裂纹，最终张开；外观可能仍完整，强度却已经没了。</li>
+</ol>
+<p>油气工况里同一机理叫爆炸减压，机理与抗 RGD 牌号可对照<a href="/articles/oil-gas-o-ring-guide/">油气工况的爆炸减压机理与抗 RGD 牌号</a>。现场别只盯泄漏率，拆下来看断面更能定位——通用的痕迹判读见<a href="/articles/o-ring-failure-modes/">从损伤痕迹反推根因的失效图鉴</a>：</p>
+<table>
+<thead>
+<tr>
+<th>损伤痕迹</th>
+<th>根因</th>
+<th>现场动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>表面细密气泡</td>
+<td>溶解气体在表层成核</td>
+<td>核对最近一次泄压速率与保压时间，调取该牌号 RGD 报告</td>
+</tr>
+<tr>
+<td>鼓包或局部隆起</td>
+<td>内部微泡合并、界面剥离</td>
+<td>核查该批次配方与硫化体系，暂停同批次继续装机</td>
+</tr>
+<tr>
+<td>断面细密裂纹但外观完好</td>
+<td>内部过饱和开裂，典型 RGD</td>
+<td>按 NORSOK M-710 或 ISO 19880-7 复验，不要只补做氦检</td>
+</tr>
+<tr>
+<td>挤出撕裂、边缘缺口</td>
+<td>沟槽间隙与压力侧挤出，不是 RGD 主因</td>
+<td>先查挡圈和填充率，见第七节</td>
+</tr>
+</tbody>
+</table>
+<p>《油气储运》2024 年第 7 期的综述整理了鼓泡断裂机理与 Yamabe、Koga 等人的试验，并给出填料抗 RGD 排序：芳纶浆粕 &gt; 碳纳米管 &gt; 四氟乙烯微粉 &gt; 纯炭黑。这是<strong>填料与配方层面的排序</strong>，不是牌号推荐；它解释的恰恰是「同为 HNBR，不同配方结果差很多」。</p>
+<p>评级口径也要看懂：NORSOK M-710 采用 0–5 级评分，行业资料给出的判定是 0–3 通过、4–5 失败；常见的四段式结果如 0000，要连同牌号、温度、压力与循环次数一起读——James Walker 资料中的条件为 100℃、150 bar、10 次循环。Angst+Pfister 公布的 FKM1 得 0000，是某牌号在该条件下的结果，不能推成「所有 FKM 都抗 RGD」。四位的逐位定义请以 NORSOK M-710 原文为准，本文不据二手口径拆解，避免验收时引用错误。另有行业资料提出泄压速率超过 10 bar/min 后风险陡增；这是资料口径而非标准条文，引用时必须标出来源。</p>
+<h2>四、ISO 19880-7:2025 到底管什么：70MPa、-40~65℃ 与 180℃ 的那个「注」</h2>
+<p>第一份专门针对加氢站橡胶 O 形圈的国际标准已经发布：<strong><a href="https://www.iso.org/standard/81701.html">ISO 19880-7:2025</a></strong>，2025-08-06 发布，第 1 版，23 页，归口 ISO/TC 197。它适用于压力不超过 70MPa、环境温度 -40~65℃ 的加氢站橡胶 O 形圈，并基于 ISO 3601 系列开发。最容易被漏读的是注 3：<strong>被密封的氢气温度可升至 180℃</strong>。环境温度上限 65℃ 不等于气体温度上限，把这两个数当成同一个，选型会在充温升那一段出错，见第六节。</p>
+<p>国内对应标准也已正式发布：<strong>GB/T 31138.7-2026《氢气加氢站 第 7 部分：橡胶 O 形圈》</strong>，2026-09-28 发布、2027-01-01 实施，目前处于「即将实施」状态，修改采用 ISO 19880-7:2025，可在<a href="https://std.samr.gov.cn/gb/search/gbDetailed?mode=p&amp;id=U4CaB%2F069us%3D">全国标准信息公共服务平台</a>查询。文中引用的材料符号包括 NBR S、NBR P、FKM、EPDM P、VMQ、HNBR P、PU；硬度档位为 IRHD（国际橡胶硬度）70/80/90，其中 VMQ 为 70/80、PU 为 95。对硫磺硫化体系，提出控制硫污染物，限值为 0.004 µmol/mol（每摩尔气体中硫污染物不超过 0.004 微摩尔）；挡圈按 GB/T 3452.4-2020 配置。这些参数细节源自标准制定过程的讨论稿，正式文本为准。</p>
+<p>网上大量中文解读来自二手转述，站点自声明并不等同标准原文。写验收条款前，以 ISO 官网条目和正式标准文本为准——GB/T 31138.7-2026 虽已发布，但 2027-01-01 才实施，过渡期采购要写明按正式文本验收。</p>
+<h2>五、高压氢气密封 O 型圈怎么选：七类弹性体取舍，而非「FFKM 万能」</h2>
+<p>同一只 HNBR，过氧化物硫化和硫磺硫化是两种脾气；同一牌号 FKM，在常温高压和 -40℃ 预冷段的表现可能反过来。挑材料就是挑牌号，不是挑名字。任何「某材料一定耐氢」的说法，都要落到牌号和报告上。</p>
+<p>高压氢气密封 O 型圈选材：70MPa 主流 HNBR/FKM，预冷段用 EPDM；FFKM 贵但不等于抗 RGD，最终以牌号报告为准。</p>
+<table>
+<thead>
+<tr>
+<th>材料</th>
+<th>标准符号（草案口径，以正式文本为准）</th>
+<th>硬度档 IRHD</th>
+<th>强项</th>
+<th>红线</th>
+<th>典型位置</th>
+<th>需索要的报告</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HNBR</td>
+<td>HNBR P</td>
+<td>70/80/90，90 为高压主流</td>
+<td>过氧化物硫化，抗 RGD 与耐磨兼顾</td>
+<td>配方差异大；硫磺体系须控硫污染物</td>
+<td>70MPa 瓶阀、加氢枪</td>
+<td>RGD 报告 + 氢暴露体积变化</td>
+</tr>
+<tr>
+<td>FKM</td>
+<td>FKM</td>
+<td>70/80/90</td>
+<td>高温强度好，相容性数据较全</td>
+<td>低温回弹受牌号限制，预冷段需实测</td>
+<td>高压静密封、压缩机</td>
+<td>NORSOK M-710 评级 + 低温回弹</td>
+</tr>
+<tr>
+<td>EPDM</td>
+<td>EPDM P</td>
+<td>70/80/90</td>
+<td>耐水、耐低温，预冷段常见</td>
+<td>禁与矿物油接触；需看氢暴露数据</td>
+<td>预冷段、水系介质</td>
+<td>氢相容性 + 低温压缩永久变形</td>
+</tr>
+<tr>
+<td>VMQ</td>
+<td>VMQ</td>
+<td>70/80</td>
+<td>宽温域</td>
+<td>机械强度低，高压挤出风险</td>
+<td>低压宽温辅助位</td>
+<td>挤出与 RGD 验证</td>
+</tr>
+<tr>
+<td>PU</td>
+<td>PU</td>
+<td>95</td>
+<td>高硬度、抗挤出</td>
+<td>高温水解与回弹边界</td>
+<td>高压挡圈配合位</td>
+<td>高温压缩永久变形</td>
+</tr>
+<tr>
+<td>NBR</td>
+<td>NBR S / NBR P</td>
+<td>70/80/90</td>
+<td>成本低，低压可用</td>
+<td>35/70MPa 主流不靠它；S 体系须控硫</td>
+<td>低压气氢、非关键位</td>
+<td>氢气恒温泄漏对比</td>
+</tr>
+<tr>
+<td>FFKM</td>
+<td>草案符号表未列（待正式文本核对）</td>
+<td>按牌号</td>
+<td>关键位、极端温度</td>
+<td>贵不等于自动抗 RGD</td>
+<td>关键小批量位</td>
+<td>逐牌号 RGD + 相容性报告</td>
+</tr>
+</tbody>
+</table>
+<p>HNBR 是 70MPa 的主流候选，但过氧化物与硫磺硫化是两回事，耐温边界随配方变化，细节见<a href="/articles/hnbr-o-ring-guide/">HNBR 的硫化体系与耐温边界</a>。「NBR 能不能封氢」的短答案是低压可谈、高压不建议；NOK 恩福的氢气恒温泄漏对比覆盖 HNBR、FKM、EPDM、CIIR、FVMQ，可作为同条件横向观察的起点。FFKM 的价值在关键位与温度边界，抗 RGD 仍要看该牌号报告——不能从「贵」推出「通过」。</p>
+<h2>六、-40℃ 预冷与充气温升：密封件被两头夹</h2>
+<p>加氢过程的温度边界比多数人想得宽。SAE J2601 把加注协议按 H35/H70 与 T40/T30/T20 预冷等级分类，参考条件下的目标是 3 分钟内加满、瓶内气体不超过 85℃、SOC 达到 95% 以上（来自公开论文与 SAE 新闻稿，非标准条文逐字引用；不同版本表格数值有差异）。《南方能源建设》2023 年的 70 MPa 加氢站动态模拟给出预冷氢气 -40~-33℃、Table D28 终压 86.8MPa、平均增压 28MPa/min。</p>
+<p>把这些数字和 ISO 19880-7:2025 注 3 放在一起看：<strong>同一只 O 型圈，外侧可能泡在 -40℃ 的预冷氢气里，被密封侧气体温度却可升至 180℃。</strong>两端边界同时压在几毫米的截面上。</p>
+<p>低温那头，橡胶一硬，压缩回弹跟不上，界面就贴不住了。高温这头更麻烦——气体一热，溶胀、软化、挤出倾向一起上来。两头都得让供应商给数据：低温回弹与压缩永久变形，高温强度与挤出验证。只给一头的报告，题只答了一半。</p>
+<h2>七、沟槽、挡圈与金属件：氢工况下要改的三件事</h2>
+<p>压力上到 35/70MPa，沟槽和周边金属件不能沿用普通液压工况，间隙、挡圈与结构升级要一起算，详见<a href="/articles/ultra-high-pressure-seal-guide/">40MPa 以上的间隙、挡圈与结构升级</a>。氢工况另有三处必须单独处理。</p>
+<p><strong>第一，填充率要按氢暴露修正。</strong>橡胶在氢中会发生体积变化，照常规填充率设计，可能装配时过满、运行后又欠压。GB/T 31138.7-2026 制定过程给出的修正是 F_c = F × b，即用氢暴露体积膨胀率 b 修正基础填充率 F；沟槽设计温度取 (30±3)℃。其中 b 必须由该牌号的氢暴露体积变化试验测得，不能套用通用值——测量口径见<a href="/articles/o-ring-swelling-guide/">氢暴露体积变化率怎么测、多少算异常</a>。具体限值以 2027-01-01 实施的正式文本为准，落地前须与供应商图纸核对。</p>
+<p><strong>第二，挡圈按现行国标配。</strong>GB/T 3452.4-2020《液压气动用 O 形橡胶密封圈 第 4 部分：抗挤压环（挡环）》于 2020-11-19 发布并实施。高压侧间隙与 PTFE/PEEK 挡圈按该标准和设备图纸配置。挡圈解决的是挤出，不解决 RGD，两者不能互相替代；挤出咬伤的五个条件和挡圈方向见<a href="/articles/o-ring-extrusion-guide/">挡圈怎么装、挤出咬伤的五个条件</a>。</p>
+<p><strong>第三，金属侧按金属的标准判断。</strong>这里点名纠正一个高频误引：<strong>ISO 11114-4:2017 是钢的抗氢脆试验方法，不是橡胶的氢相容性标准</strong>；非金属相容性应看 ISO 11114-2:2021，其国标转化（计划号 20253413-T-469，2025-08-06 下达）目前正在批准中。阀体与管路常用 316L 或镍基合金；高强钢紧固件（如 12.9 级螺栓）属于需要单独做抗氢脆评估的红线位置，不能按常规强度等级直接选。</p>
+<h2>八、采购与验收清单：让供应商交什么</h2>
+<p>采购高压氢气密封 O 型圈要六项交付物：牌号与硫化体系、氢相容性数据、RGD 报告、压力循环次数、检漏边界和沟槽挡圈图。把要求写成这六项，比在电话里问「耐不耐氢」有效得多；通用字段模板见<a href="/articles/o-ring-purchase-spec/">采购规格书六项字段怎么写</a>。</p>
+<ol>
+<li><strong>牌号 + 硫化体系 + 硬度</strong>：只写 HNBR 不够，要写具体牌号、过氧化物还是硫磺硫化、IRHD 硬度。</li>
+<li><strong>氢相容性/渗透数据</strong>：注明测试介质、温度、压力与依据方法，例如 ISO 2782-1。</li>
+<li><strong>RGD 报告</strong>：按 NORSOK M-710 或 ISO 19880-7，附评级、样品牌号、温度、压力、循环次数；0000 这类结果没有条件就是无效信息。</li>
+<li><strong>压力循环次数</strong>：按实际加注频次核对试验循环数，别只拿静态保压结果交差。</li>
+<li><strong>氦质谱/真实氢检漏</strong>：两种方法都要说明边界，氦检合格不等于氢工况合格。</li>
+<li><strong>沟槽填充率与挡圈图</strong>：含 F_c = F × b 的修正过程、设计温度与挡圈规格。</li>
+</ol>
+<p>三种场合不要硬上弹性体：一是压力与间隙已经超出挡圈、沟槽能兜住的挤出边界；二是泄压速率与温升组合超出该牌号 RGD 报告覆盖的条件；三是持续超温或深冷到橡胶失去弹性——这一类应转向 PTFE、金属 C 形圈或深冷方案。</p>
+<table>
+<thead>
+<tr>
+<th>常见错误说法</th>
+<th>正确口径</th>
+<th>可核验出处</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「橡胶也会氢脆」</td>
+<td>氢脆是金属晶格脆化；橡胶对应的是 RGD 起泡开裂</td>
+<td>ISO 11114-4:2017（钢）；NORSOK M-710</td>
+</tr>
+<tr>
+<td>「ISO 11114-4 是橡胶氢相容性标准」</td>
+<td>它是钢的氢脆试验方法；非金属看 ISO 11114-2:2021</td>
+<td>ISO 官网条目；国标转化计划 20253413-T-469</td>
+</tr>
+<tr>
+<td>「氢渗透率随压差几何级数上升」</td>
+<td>该说法未标来源；实测为溶解度低、扩散快，总体渗透率相对不高</td>
+<td>Angst+Pfister 中文技术页；ISO 2782-1</td>
+</tr>
+<tr>
+<td>「接触比压取系统压力 1.2–1.5 倍」</td>
+<td>流传经验值缺出处；应按沟槽设计、填充率与挡圈配置核算</td>
+<td>ISO 19880-7:2025；GB/T 31138.7-2026</td>
+</tr>
+<tr>
+<td>「氦检合格就等于氢工况合格」</td>
+<td>氦与氢行为不同；需真实氢检漏加 RGD、压力循环数据</td>
+<td>NOK 恩福氢气恒温泄漏对比</td>
+</tr>
+</tbody>
+</table>
+<h2>结论</h2>
+<p>选型不用一次想全。先认清你在哪个压力档、介质会不会骤降，这决定了你要向供应商索要哪几份报告。真正让密封圈早死的，往往不是选错材料，而是拿一份没写试验条件的 RGD 评级当通行证。最贵的材料不一定最合适，最便宜的也可能在第一次骤降压时从内部裂开。真正决定寿命的，是牌号报告与实际工况是否对得上。</p>
+<p>需要按沟槽反查尺寸，用<a href="/tool/">规格查询工具</a>；要按 35/70MPa、预冷等级与泄压速率核对牌号报告，把工况参数发到<a href="/contact/">询单页</a>，我们按报告逐项比对后再给方案。</p>
+<h2>参考资料</h2>
+<ul>
+<li>International Organization for Standardization. <em>ISO 19880-7:2025: Gaseous hydrogen — Fuelling stations — Part 7: Rubber O-rings for hydrogen fuelling stations</em>. ISO, 6 Aug. 2025, www.iso.org/standard/81701.html. Accessed 26 Nov. 2026.</li>
+<li>全国标准信息公共服务平台. "GB/T 31138.7-2026《氢气加氢站 第 7 部分：橡胶 O 形圈》." 2026-09-28 发布，2027-01-01 实施. std.samr.gov.cn. Accessed 26 Nov. 2026.</li>
+<li>International Organization for Standardization. <em>ISO 11114-4:2017: Gas cylinders — Compatibility of cylinder and valve materials with gas contents — Part 4: Test methods for selecting steels resistant to hydrogen embrittlement</em>. www.iso.org/standard/64587.html. Accessed 26 Nov. 2026.</li>
+<li>International Organization for Standardization. <em>ISO 11114-2:2021: Compatibility of cylinder and valve materials with gas contents — Part 2: Non-metallic materials</em>. www.iso.org/standard/77832.html. Accessed 26 Nov. 2026.</li>
+<li>国家市场监督管理总局. <em>GB/T 3452.4-2020 液压气动用 O 形橡胶密封圈 第 4 部分：抗挤压环（挡环）</em>. 19 Nov. 2020.</li>
+<li>SAE International. <em>SAE J2601: Fueling Protocols for Light Duty Gaseous Hydrogen Surface Vehicles</em>. 官方新闻稿. Accessed 26 Nov. 2026.</li>
+<li>《南方能源建设》. "70 MPa 加氢站动态模拟与能耗分析." 2023.</li>
+<li>Angst+Pfister. "Verifiably ready to go — 氢工况密封实测." www.angst-pfister.com/zh_CN/media-resources/solutions-hub/Verifiably-ready-to-go.html. Accessed 26 Nov. 2026.</li>
+<li>《油气储运》. "纯氢/掺氢管道密封圈与密封垫性能研究进展." 2024 年第 7 期, yqcy.pipechina.com.cn. Accessed 26 Nov. 2026.</li>
+<li>James Walker. "Rapid Gas Decompression — 0000 评级与试验条件." 技术资料. Accessed 26 Nov. 2026.</li>
+<li>NOK 恩福. "燃料电池氢罐用 O 形圈：氢气恒温泄漏对比数据." www.nok-freudenberg.com/download/38.html. Accessed 26 Nov. 2026.</li>
+</ul>
+      <div class="cta">
+        <h3>需要按你的实际工况定材质或规格？</h3>
+        <p>用工具输入温度与介质，可以直接看到推荐材质与被排除材质的原因；也可以把工况发给我们做一对一的选型确认。</p>
+        <a class="btn solid" href="/tool/" style="margin-right:10px">打开选型工具</a>
+        <a class="btn solid" href="/contact/">提交工况咨询</a>
+      </div>
+      <div class="rel"><h3>相关阅读</h3><ul><li><a href="/articles/o-ring-size-notation/">O 型圈规格怎么看：内径×截面、公差与 GB/T 3452.1 的表示法</a></li><li><a href="/articles/o-ring-material-selection/">O 型圈材质选型速查表：按温度和介质三步定材质</a></li><li><a href="/articles/o-ring-compression-groove-design/">O 型圈压缩率怎么取：静密封、往复动密封与旋转密封的沟槽设计要点</a></li><li><a href="/articles/o-ring-standards-comparison/">O 型圈标准对照：GB/T 3452.1、ISO 3601、JIS B 2401 与 AS568 能不能互换</a></li></ul></div>
+    </div>
+  </div>
+</article>
+
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>密封件.cn</h4>
+        <p>O 型密封圈规格查询与选型参考站。规格数据依据 GB/T 3452.1-2005（等同采用 ISO 3601-1），材质结论来自工程实践归纳，供设计选型与采购比对使用。</p>
+      </div>
+      <div>
+        <h4>工具与资料</h4>
+        <ul>
+          <li><a href="/tool/">O型圈规格查询工具</a></li>
+          <li><a href="/materials/">材质百科</a></li>
+          <li><a href="/articles/">技术文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务</h4>
+        <ul>
+          <li><a href="/contact/">选型咨询与报价</a></li>
+          <li><a href="/about/">关于本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      © 2026 密封件.cn　本站数据仅供参考，正式定型请以厂家实测报告及标准原文为准。
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
